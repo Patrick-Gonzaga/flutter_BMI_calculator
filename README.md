@@ -1,16 +1,49 @@
-# imc_calc
+# 🧮 BMI Calculator – Flutter App
 
-A new Flutter project.
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-3.0-blue?logo=flutter" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-2.17-blue?logo=dart" alt="Dart">
+</p>
 
-## Getting Started
+## 📱 About the Project
 
-This project is a starting point for a Flutter application.
+A simple and modern Body Mass Index (BMI) calculator built with Flutter.  
+Users can input their height and weight, calculate their BMI, and instantly view the result with a personalized health classification.  
+The app includes smooth validation and visual feedback to ensure a great user experience.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Technologies
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter (Material Design UI)  
+- Dart  
+- Stateful Widgets for managing dynamic behavior  
+- Custom UI components (buttons, forms, input fields)  
+- Error validation and feedback mechanisms  
+
+---
+
+## 🧠 Features
+
+✅ Enter height and weight  
+✅ Show error messages **only after pressing “Calculate”**  
+✅ Reset button in the AppBar clears all fields and hides errors  
+✅ Automatic BMI calculation and classification  
+✅ Smooth and responsive design  
+
+---
+
+## ⚙️ How to Run
+
+```bash
+# Clone the repository
+git clone https://github.com/Patrick-Gonzaga/flutter_BMI_calculator.git
+
+# Navigate into the project directory
+cd flutter_BMI_calculator
+
+# Install dependencies
+flutter pub get
+
+# Run the app
+flutter run
